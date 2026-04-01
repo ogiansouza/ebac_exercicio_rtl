@@ -1,15 +1,46 @@
-# Requisitos
-## Instalar as dependências
-`npm install` ou `yarn install`
+# Projeto React com TypeScript
 
-## Para executar os testes
-`npm run test` ou `yarn test`
+Aplicacao React com TypeScript para exibicao de posts e comentarios, com testes utilizando React Testing Library.
 
-## Para executar a aplicação em localhost
-`npm start` ou `yarn start`
+## Requisitos
 
-# Para o exercício
-O arquivo onde o teste deve ser escrito está em src/components/PostComments/PostComments.test.tsx
+- Node.js 18+ (recomendado)
+- npm 9+ (recomendado)
 
-## Resolução
-Neste repositório existe uma branch chamada **resolucao** com o exercício resolvido, é importante que a utilize como consulta caso tenha dificuldades ou até mesmo para comparar com a abordagem que você adotou, **não faça simplesmente um copiar/colar** - confio em você ;)
+## Instalacao
+
+```bash
+npm install
+```
+
+## Scripts disponiveis
+
+### Rodar em desenvolvimento
+
+```bash
+npm start
+```
+
+### Executar testes
+
+```bash
+npm test
+```
+
+### Gerar build de producao
+
+```bash
+npm run build
+```
+
+## Estrutura principal
+
+- `src/components/Post`: componente de post
+- `src/components/PostComments`: componente de comentarios
+- `src/models/Comment.ts`: modelo de dados de comentario
+
+## Tecnologias
+
+- React
+- TypeScript
+- React Testing Library
